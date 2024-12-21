@@ -20,7 +20,7 @@ BITS 16          ; start in a 16-BIT mode (move into 32 or 64 after everything i
 ```
 - `org`: do all of the addressing relative to this address
 
-## Correct sizing
+## Padding and Boot Signature
 - At the very end of this bootloader assembly file will be:
 ```asm
 times 510-($-$$) db 0
